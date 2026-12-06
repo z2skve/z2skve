@@ -52,7 +52,7 @@ Currently working on machine-learning classification of encrypted network traffi
 
 ## Education
  
-> **B.Sc. Computer Engineering** — Universidad de Alcalá (UAH), 2022 – present
+> **B.Sc. Computer Engineering** — Universidad de Alcalá (UAH), 2023 – present
 
 ---
 
