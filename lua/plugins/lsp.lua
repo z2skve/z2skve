@@ -13,15 +13,18 @@ return {
                         "--background-index",
                         "--fallback-style=Google",
                     },
+                    --[[
                     init_options = {
                         fallbackFlags = { "-std=c++23" },
                     },
+                    ]]--
                 },
                 html = {},
                 cssls = {},
                 emmet_ls = {
-                    filetypes = { "html", "css", "sass", "scss", "less", "svelte" },
+                    filetypes = { "html", "css", "sass", "scss", "less", "svelte", "typescriptreact", "javascriptreact" },
                 },
+                vtsls = {},
                 rust_analyzer = {
                     settings = {
                         ["rust-analyzer"] = {
